@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "a696d2751a11874a",
+    "type": "split",
+    "children": [
+      {
+        "id": "21e2dd96c68f2d26",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2becdeb0cfa6a977",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Software Design/Session 6_Design of Methods/_Forum.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_Forum"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3a4350591fcdae99",
+    "type": "split",
+    "children": [
+      {
+        "id": "f50b8ee68bd56ac6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7671fced7933cfd4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cbb60a5f9de365a4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0f83f85327fc07a7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "349158dbf6c4f207",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Memahami Konsep Limit Fungsi Aljabar & Sifat-Sifatnya.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Memahami Konsep Limit Fungsi Aljabar & Sifat-Sifatnya"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 295.5
+  },
+  "right": {
+    "id": "607c5bd8b0edc27b",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e7fb013f58e0575",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a96b204e891cdb23",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Entrepreneurship/1_Overview 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 1_Overview 1"
+            }
+          },
+          {
+            "id": "0c02048fdef00cc3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Forum/Calculus&SC/3_Limit.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 3_Limit"
+            }
+          },
+          {
+            "id": "366607bcca901c9e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d6c1c78f07536489",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Forum/Calculus&SC/3_Limit.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 3_Limit"
+            }
+          },
+          {
+            "id": "2f7a9c2e16f8381f",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": true,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": true,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": true,
+      "command-palette:Open command palette": true,
+      "audio-recorder:Start/stop recording": true,
+      "obsidian-kanban:Create new board": true,
+      "marp-slides:Show Slide Preview": true,
+      "table-editor-obsidian:Advanced Tables Toolbar": true,
+      "omnisearch:Omnisearch": true
+    }
+  },
+  "active": "2becdeb0cfa6a977",
+  "lastOpenFiles": [
+    "_template/Forum.md",
+    "Software Design/Session 6_Design of Methods/Enrichment.md",
+    "Software Design/Session 7/Value Propositon.md",
+    "Software Design/Session 7",
+    "Calculus and Scientific Computing/Session 5_Integration/integral.mp4",
+    "Calculus and Scientific Computing/Session 5_Integration",
+    "Software Design/Session 6_Design of Methods/_Forum.md",
+    "Software Design/Personal Notes/1_What is software design.md",
+    "1_Gameplan/0915_122025.md",
+    "_template/Gameplan CL.md",
+    "Software Design/Session 6_Design of Methods/Gambaran Umum Desain Modul dan Metode.md",
+    "Software Design/Session 6_Design of Methods/kohesion.py",
+    "Software Design/Session 5_Essentials of Object-Oriented Design/20241102170710_LN 3.pdf",
+    "Software Design/Session 4_LAB_Software Desain Application/Practicum Module 1 Nov 4 2024.pdf",
+    "Software Design/Session 4_LAB_Software Desain Application",
+    "Software Design/untitled folder",
+    "Software Design/Session 6_Design of Methods/LN 4 Nov 2 2024.pdf",
+    "Entrepreneurship/Session 5_/Value Proposition Canvas.mp4",
+    "Clippings/Understanding Object-Oriented Design Principles.md",
+    "Software Design/_SD Assesment.md",
+    "Clippings/Welcome to BINUSMAYA.md",
+    "_template/Gameplan LEC.md",
+    "_template/Gameplan LAB.md",
+    "Untitled.md",
+    "Forum 1.md",
+    "2024-12-10.md",
+    "tata tertib exam.jpeg",
+    "Software Design/Forum/5_Essentials of Object-Oriented Design.md",
+    "Obisidian/Pasted image 20241207094118.png",
+    "Obisidian/Pasted image 20241207081611.png",
+    "Obisidian/Pasted image 20241207090526.png",
+    "Entrepreneurship/Session 4_Idea Generation/Market Research.md",
+    "Pasted image 20241207090526.png",
+    "Calculus and Scientific Computing/Resources/Cara menulis equation di Word.md",
+    "Pasted image 20241207081611.png",
+    "Pasted image 20241207094118.png",
+    "Entrepreneurship/Session 4_Idea Generation/2_Forum.md",
+    "Entrepreneurship/Session 3_Understanding Your Customers/2_Forum.md",
+    "Calculus and Scientific Computing/Session 4_Derivatives/4_Forum.md",
+    "Calculus and Scientific Computing/Session 3_Limits/2_Forum.md",
+    "Entrepreneurship/Resources/Apa itu Design Thinking.md",
+    "Entrepreneurship/Resources/3_.md",
+    "Calculus and Scientific Computing/Session 2_Introduction to Calculus and Scientific Computing/2_Forum.md",
+    "Obisidian/_media/benefitoop.png",
+    "Calculus and Scientific Computing/TUGAS/TP1/Aspose.Words.6f2c3cb2-312f-4e85-ad7e-aac83fe7d1fc.003.png",
+    "Calculus and Scientific Computing/TUGAS/TP1/Aspose.Words.6f2c3cb2-312f-4e85-ad7e-aac83fe7d1fc.002.png",
+    "Untitled.canvas"
+  ]
+}

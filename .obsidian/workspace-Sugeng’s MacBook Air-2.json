@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "a696d2751a11874a",
+    "type": "split",
+    "children": [
+      {
+        "id": "bdc4c067ceeb5b00",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8eccd961c5a1307a",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Semester 1_Periode 2/Entrepreneurship/Session 14_Creating Your Bussiness/20241017145852_LN 10.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "20241017145852_LN 10"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3a4350591fcdae99",
+    "type": "split",
+    "children": [
+      {
+        "id": "f50b8ee68bd56ac6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7671fced7933cfd4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cbb60a5f9de365a4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0f83f85327fc07a7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "349158dbf6c4f207",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Memahami Konsep Limit Fungsi Aljabar & Sifat-Sifatnya.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Memahami Konsep Limit Fungsi Aljabar & Sifat-Sifatnya"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 342.5
+  },
+  "right": {
+    "id": "607c5bd8b0edc27b",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e7fb013f58e0575",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a96b204e891cdb23",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Calculus and Scientific Computing/Session 6 _Partial Derivative/_Forum.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for _Forum"
+            }
+          },
+          {
+            "id": "0c02048fdef00cc3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Forum/Calculus&SC/3_Limit.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 3_Limit"
+            }
+          },
+          {
+            "id": "366607bcca901c9e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d6c1c78f07536489",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Semester 1_Periode 2/Calculus and Scientific Computing/Session 11_Linear Algebra/Resources.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Resources"
+            }
+          },
+          {
+            "id": "2f7a9c2e16f8381f",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": true,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": true,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": true,
+      "command-palette:Open command palette": true,
+      "audio-recorder:Start/stop recording": true,
+      "obsidian-kanban:Create new board": false,
+      "marp-slides:Show Slide Preview": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "omnisearch:Omnisearch": false,
+      "mermaid-tools:Open Mermaid Toolbar": false
+    }
+  },
+  "active": "8eccd961c5a1307a",
+  "lastOpenFiles": [
+    "Semester 1_Periode 2/Calculus and Scientific Computing/UJIAN/bantu hitung.xlsx",
+    "Pasted image 20250215175828.png",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/interpolation.mp4",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/Interpolation Formula Definition, Concepts and Examples.md",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/Interpolation PPT Oct 28 2024.pptx",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/interpolasi.pptx",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/LN 9.pdf",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/Resources.md",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/Interpolasi - Metode Numerik.mp4",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation/Forum.md",
+    "Semester 1_Periode 2/Calculus and Scientific Computing/Session 14_Application of Calculus in Machine Learning/Session 13_Interpolation",
+    "Semester 1_Periode 2/Entrepreneurship/Session 13_Creating Your Business Model/LN 09.pdf",
+    "Semester 1_Periode 2/Entrepreneurship/Session 12_Competitive Analysis/LN Report Oct 17 2024.pdf",
+    "Semester 1_Periode 2/Entrepreneurship/Session 5_Value Proposition Canvas/20241017143820_LN 04.pdf",
+    "Semester 1_Periode 2/Software Design/Session 3_The Paradigm of Object-Orientation and Beyond/3_Forum.md",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126182127.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126082700.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126082337.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126082420.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126082144.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126080818.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126075713.png",
+    "Semester 1_Periode 2/Software Design/Personal Notes/media/Pasted image 20241126073523.png",
+    "Semester 1_Periode 2/Software Design/UJIAN/JAWABAN.docx",
+    "Semester 1_Periode 2/Software Design/Session 8_LAB_OOP and Beyond/Untitled.md",
+    "Semester 1_Periode 2/Software Design/Session 7_Design of Objects/Ringkasan.md",
+    "Semester 1_Periode 2/Software Design/Session 7_Design of Objects/_Forum.md",
+    "Semester 1_Periode 2/Software Design/Session 6_Design of Methods/Ringkaasan.md",
+    "Semester 1_Periode 2/Software Design/Session 6_Design of Methods/Gambaran Umum Desain Modul dan Metode.md",
+    "Semester 1_Periode 2/Software Design/Session 6_Design of Methods/_Forum.md",
+    "Semester 1_Periode 2/Software Design/Session 5_Essentials of Object-Oriented Design/Ringkasan.md",
+    "Semester 1_Periode 2/Software Design/Session 5_Essentials of Object-Oriented Design/5_Forum.md",
+    "Semester 1_Periode 2/Software Design/Session 3_The Paradigm of Object-Orientation and Beyond/Ringkasan.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 9_Overview 2/Overview VICON.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 5_Value Proposition Canvas/Value Propositon.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 5_Value Proposition Canvas/Ringkasan.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 5_Value Proposition Canvas/Bussines Pattern.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 5_Value Proposition Canvas/2_Forum.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 6_Positioning Your Business/STP Marketing Strategy Comprehensive Guide.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 6_Positioning Your Business/_Forum.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 6_Positioning Your Business/Ringkasan LN.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 14_Creating Your Bussiness/Resources.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 4_Idea Generation/Ringkasan.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 4_Idea Generation/Market Research.md",
+    "Semester 1_Periode 2/Entrepreneurship/Session 4_Idea Generation/2_Forum.md",
+    "Obisidian/_media/Pasted image 20250209180815.png",
+    "Untitled.canvas"
+  ]
+}

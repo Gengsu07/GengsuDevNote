@@ -1,0 +1,17 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "date": "datetime",
+    "Pelajaran": "multitext",
+    "Waktu": "date",
+    "Jenis Kelas": "multitext",
+    "Resources": "multitext",
+    "Keyword": "multitext",
+    "Session": "number",
+    "Dosen": "multitext",
+    "start": "date",
+    "end": "date"
+  }
+}
