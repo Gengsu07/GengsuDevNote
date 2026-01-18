@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FullStack Developer/2.CSS.md",
+                "file": "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/1. Data Ingestion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.CSS"
+              "title": "1. Data Ingestion"
             }
           }
         ]
@@ -181,7 +181,6 @@
   "left-ribbon": {
     "hiddenItems": {
       "bases:Create new base": false,
-      "remotely-save:Remotely Save": false,
       "switcher:Open quick switcher": true,
       "graph:Open graph view": false,
       "canvas:Create new canvas": true,
@@ -200,8 +199,20 @@
   },
   "active": "d08f12bf57c862a8",
   "lastOpenFiles": [
-    "FullStack Developer/1.HTML.md",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/3.1-+Important+Component+Of+Langchain.pdf",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/1. Data Ingestion.md",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Complete Agentic AI Bootcamp With LangGraph and Langchain.md",
+    "Fullstack AI/Agentic AI/References/Building a Markdown Knowledge Ingestor for RAG with LangChain.md",
+    "Fullstack AI/Agentic AI/References/Markdown loading approaches in LangChain.md",
+    "Fullstack AI/Agentic AI/References",
+    "Fullstack AI/Agentic AI",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 4 - Pydantic.md",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/intro.ipynb",
+    "Fullstack AI/NLP/NLP in One Shot.md",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain",
     "FullStack Developer/2.CSS.md",
+    "FullStack Developer/1.HTML.md",
     "Pasted image 20250916222945.png",
     "FullStack Developer/_ss/Pasted image 20250916223247.png",
     "FullStack Developer/_ss/Pasted image 20250916223012.png",
@@ -212,13 +223,9 @@
     "FullStack Developer/Project",
     "FullStack Developer/untitled folder",
     "Fullstack JavaScript/Javascript/Fundamental/5.Arrays.md",
-    "Fullstack JavaScript/Books/React in Depth by Morten Barklund.pdf",
-    "FullStack Developer",
     "Interview.md",
     "Fullstack JavaScript/Javascript/Fundamental/6. Functions.md",
     "Clippings/Sign in  Binusmaya Learning Management System.md",
-    "Fullstack JavaScript/Javascript/Fundamental/js/Arrays/exercises/tempCodeRunnerFile.js",
-    "Fullstack JavaScript/Javascript/Fundamental/js/Arrays/exercises/sumArray.js",
     "Fullstack JavaScript/Javascript/Fundamental/Exercise.md",
     "Fullstack JavaScript/Javascript/Fundamental/Others.md",
     "Fullstack JavaScript/Javascript/Fundamental/4.Objects.md",
@@ -226,11 +233,9 @@
     "Fullstack JavaScript/Javascript/Fundamental/2.Operators.md",
     "Fullstack JavaScript/Javascript/Fundamental/1.Basic.md",
     "Clippings/Normalization in DBMS - 1NF, 2NF, 3NF, BCNF, 4NF and 5NF  Studytonight.md",
-    "Clippings",
     "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250619071918.png",
     "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250619071904.png",
     "Fullstack JavaScript/Javascript/Fundamental/js/Functions/Pasted image 20250616175147.png",
-    "Fullstack JavaScript/Javascript/Fundamental/js/Functions/9_changingThis.js",
     "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250616175147.png",
     "Fullstack AI/README.md",
     "Fullstack AI/A 6 Step Field Guide for Building Machine Learning Projects.md",
@@ -238,12 +243,6 @@
     "Pasted image 20250529105902.png",
     "Untitled Kanban.md",
     "Fullstack AI/Framework.md",
-    "Fullstack AI/Evaluation.md",
-    "Fullstack AI/NLP/NLP in One Shot.md",
-    "flag_rebuild.md",
-    "Sign in  Binusmaya Learning Management System.md",
-    "Semester 2_Periode 1/Data Structures and Algorithm Analysis/19_LAB_Stack & Queue/Stack and Queue in Java - Scaler Topics.md",
-    "Semester 2_Periode 1/Data Structures and Algorithm Analysis/16_LAB - Stack & Queue/Stack and Queue in Java - Scaler Topics.md",
     "Semester 2_Periode 1/Data Structures and Algorithm Analysis/JavaProject/out/production/JavaProject/LabPersonal/perbandingan_array_vs_arraylist_rata2_10x.png",
     "Untitled.canvas"
   ]
