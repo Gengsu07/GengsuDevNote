@@ -13,15 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/1. Data Ingestion.md",
+                "file": "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/Embedding VS Vectorstore.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Data Ingestion"
+              "title": "Embedding VS Vectorstore"
+            }
+          },
+          {
+            "id": "45df5f6ae134aa4a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.7"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.11.7"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -197,10 +210,12 @@
       "webpage-html-export:Export Vault to HTML": false
     }
   },
-  "active": "d08f12bf57c862a8",
+  "active": "45df5f6ae134aa4a",
   "lastOpenFiles": [
-    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/3.1-+Important+Component+Of+Langchain.pdf",
+    "Fullstack AI/Agentic AI/References/Embedding models · Ollama Blog.md",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/Embedding VS Vectorstore.md",
     "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/1. Data Ingestion.md",
+    "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/3.1-+Important+Component+Of+Langchain.pdf",
     "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Complete Agentic AI Bootcamp With LangGraph and Langchain.md",
     "Fullstack AI/Agentic AI/References/Building a Markdown Knowledge Ingestor for RAG with LangChain.md",
     "Fullstack AI/Agentic AI/References/Markdown loading approaches in LangChain.md",
@@ -242,7 +257,6 @@
     "Fullstack JavaScript/Javascript/Fundamental/4. Object.md",
     "Pasted image 20250529105902.png",
     "Untitled Kanban.md",
-    "Fullstack AI/Framework.md",
     "Semester 2_Periode 1/Data Structures and Algorithm Analysis/JavaProject/out/production/JavaProject/LabPersonal/perbandingan_array_vs_arraylist_rata2_10x.png",
     "Untitled.canvas"
   ]
