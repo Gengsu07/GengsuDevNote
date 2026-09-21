@@ -4,20 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "e2d6b4a0593913b2",
+        "id": "7b5195aa824c8e12",
         "type": "tabs",
         "children": [
           {
-            "id": "d08f12bf57c862a8",
+            "id": "6d9583e2add21891",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
+<<<<<<< HEAD
                 "file": "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/Embedding VS Vectorstore.md",
+=======
+                "file": "AI Engineer/AI Engineer Learning Path.md",
+>>>>>>> d88c808 (move books to DevResources Repo)
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
+<<<<<<< HEAD
               "title": "Embedding VS Vectorstore"
             }
           },
@@ -31,6 +36,9 @@
               },
               "icon": "lucide-book-up",
               "title": "Release Notes 1.11.7"
+=======
+              "title": "AI Engineer Learning Path"
+>>>>>>> d88c808 (move books to DevResources Repo)
             }
           }
         ],
@@ -54,7 +62,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -179,8 +189,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
             }
           }
         ],
@@ -210,6 +220,7 @@
       "webpage-html-export:Export Vault to HTML": false
     }
   },
+<<<<<<< HEAD
   "active": "45df5f6ae134aa4a",
   "lastOpenFiles": [
     "Fullstack AI/Agentic AI/References/Embedding models · Ollama Blog.md",
@@ -227,36 +238,58 @@
     "Fullstack AI/NLP/NLP in One Shot.md",
     "Fullstack AI/Complete Agentic AI Bootcamp With LangGraph and Langchain",
     "FullStack Developer/2.CSS.md",
+=======
+  "active": "6d9583e2add21891",
+  "lastOpenFiles": [
+    "AI Engineer/Agentic AI/References/Markdown loading approaches in LangChain.md",
+    "AI Engineer/Agentic AI/References/Building a Markdown Knowledge Ingestor for RAG with LangChain.md",
+    "AI Engineer/Agentic AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/2. Recursive Character Text Splitter.md",
+    "AI Engineer/Agentic AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/1. Data Ingestion.md",
+    "AI Engineer/Agentic AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 4 - Pydantic.md",
+    "AI Engineer/Agentic AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Complete Agentic AI Bootcamp With LangGraph and Langchain.md",
+    "AI Engineer/Agentic AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn/3.1-+Important+Component+Of+Langchain.pdf",
+    "AI Engineer/NLP/NLP in One Shot.md",
+    "Fullstack AI/Untitled",
+    "AI Engineer/README.md",
+    "AI Engineer/Framework.md",
+    "AI Engineer/AI Engineer Learning Path.md",
+    "AI Engineer/1.Python/OOP/Inheritance.md",
+    "AI Engineer/1.Python/OOP",
+    "Interview.md",
+    "AI Engineer/1.Python",
+    "Fullstack JavaScript/Javascript/Fundamental/1.Basic.md",
+    "Fullstack JavaScript/Books/React in Depth by Morten Barklund.pdf",
+>>>>>>> d88c808 (move books to DevResources Repo)
     "FullStack Developer/1.HTML.md",
+    "AI Engineer/Books/AI Engineering Building Applications.pdf",
+    "FullStack Developer/2.CSS.md",
+    "Fullstack JavaScript/Javascript/Fundamental/6. Functions.md",
+    "Fullstack JavaScript/Javascript/Fundamental/2.Operators.md",
+    "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250619071918.png",
+    "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250619071904.png",
+    "Clippings/Simple Reinforcement Learning Temporal Difference Learning  by Andre Violante - Freedium.md",
+    "Clippings",
+    "AI Engineer/Agentic AI/References",
+    "AI Engineer/Agentic AI",
+    "AI Engineer/Agentic AI/Complete Agentic AI Bootcamp With LangGraph and Langchain/Section 5 - LangChain HandsOn",
     "Pasted image 20250916222945.png",
     "FullStack Developer/_ss/Pasted image 20250916223247.png",
     "FullStack Developer/_ss/Pasted image 20250916223012.png",
-    "FullStack Developer/_ss",
     "FullStack Developer/Pasted image 20250911211024.png",
     "Clippings/IBM Sterling Order Management System Software.md",
-    "FullStack Developer/Project/Google Clone Recap.zip",
-    "FullStack Developer/Project",
-    "FullStack Developer/untitled folder",
     "Fullstack JavaScript/Javascript/Fundamental/5.Arrays.md",
-    "Interview.md",
-    "Fullstack JavaScript/Javascript/Fundamental/6. Functions.md",
     "Clippings/Sign in  Binusmaya Learning Management System.md",
     "Fullstack JavaScript/Javascript/Fundamental/Exercise.md",
     "Fullstack JavaScript/Javascript/Fundamental/Others.md",
     "Fullstack JavaScript/Javascript/Fundamental/4.Objects.md",
     "Fullstack JavaScript/Javascript/Fundamental/3.Control Flow.md",
-    "Fullstack JavaScript/Javascript/Fundamental/2.Operators.md",
-    "Fullstack JavaScript/Javascript/Fundamental/1.Basic.md",
-    "Clippings/Normalization in DBMS - 1NF, 2NF, 3NF, BCNF, 4NF and 5NF  Studytonight.md",
-    "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250619071918.png",
-    "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250619071904.png",
     "Fullstack JavaScript/Javascript/Fundamental/js/Functions/Pasted image 20250616175147.png",
     "Fullstack JavaScript/Javascript/Fundamental/Pasted image 20250616175147.png",
-    "Fullstack AI/README.md",
-    "Fullstack AI/A 6 Step Field Guide for Building Machine Learning Projects.md",
-    "Fullstack JavaScript/Javascript/Fundamental/4. Object.md",
     "Pasted image 20250529105902.png",
+<<<<<<< HEAD
     "Untitled Kanban.md",
+=======
+>>>>>>> d88c808 (move books to DevResources Repo)
     "Semester 2_Periode 1/Data Structures and Algorithm Analysis/JavaProject/out/production/JavaProject/LabPersonal/perbandingan_array_vs_arraylist_rata2_10x.png",
     "Untitled.canvas"
   ]
